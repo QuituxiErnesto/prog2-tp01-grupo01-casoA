@@ -17,7 +17,7 @@ Por exemplo, a classe `Equipa` vai guardar os jogadores inscritos. Já a classe 
 ## Desenvolvedores
 
 - **Head** — Quituxi Ernesto
-- **Sub Head** — Denisio Chiteculo
+- **Sub Head** — Denizio Chiteculo
 - **Sub Head** — Pascoal Ambrosio
 
 ## Foco da equipa
