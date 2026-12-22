@@ -1,0 +1,15 @@
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\bin\Debug\net10.0\Taca_Futebool.exe
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\bin\Debug\net10.0\Taca_Futebool.deps.json
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\bin\Debug\net10.0\Taca_Futebool.runtimeconfig.json
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\bin\Debug\net10.0\Taca_Futebool.dll
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\bin\Debug\net10.0\Taca_Futebool.pdb
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.AssemblyInfoInputs.cache
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.AssemblyInfo.cs
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.csproj.CoreCompileInputs.cache
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.sourcelink.json
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.dll
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\refint\Taca_Futebool.dll
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.pdb
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\Taca_Futebool.genruntimeconfig.cache
+C:\Users\denizio chiteculo\prog2-tp01-grupo01-casoA\Taca_Futebool\obj\Debug\net10.0\ref\Taca_Futebool.dll
