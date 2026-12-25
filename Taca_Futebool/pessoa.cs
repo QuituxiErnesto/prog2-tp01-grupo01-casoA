@@ -15,6 +15,10 @@ private int idade;
         {
             return "Pessoa";
         }
+                public override string ToString()
+        {
+            return $"{this.nome}, {this.idade} anos — {this.Funcao()}";
+        }
     }
             
  }
