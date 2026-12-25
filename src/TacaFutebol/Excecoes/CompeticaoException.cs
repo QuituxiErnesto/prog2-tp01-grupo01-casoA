@@ -1,6 +1,6 @@
 public class CompeticaoException : Exception
 {
-    public CompeticaoException(string messagem) : base(message)
+    public CompeticaoException(string mensagem) : base(mensagem)
     {
         
     }
