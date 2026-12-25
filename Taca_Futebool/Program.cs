@@ -6,41 +6,37 @@ var e1=new Equipa("Real Madrid", 0, 0, 0);
 
 public class Equipa
 {
-    public string Nome{get;}
-    public int Pontos{get; private set;}
-    public int Marcados{get; private set;}
-    public int Sofridos{get; private set;}
-    //public List<Jogador> Jogadores{get;} = new List<Jogador>();
-    public Equipa(string name, int pontos, int marcados, int sofridos)
+    private string nome;
+    private int pontos;
+    private int marcados;
+    private int sofridos;
+//    private List<jogador> jogadores=new List<jogador>();
+    public Equipa(string nome,int pontos,int marcados, int sofridos)
     {
-        this.Nome = name;
-        this.Pontos = pontos;
-        this.Marcados = marcados;
-        this.Sofridos = sofridos;
+        this.nome=nome;
+        this.pontos=pontos;
+        this.marcados=marcados;
+        this.sofridos=sofridos;
     }
-    //public void AdicionarMembro(Jogadores jogador)
-    //{
-    //    Jogadores.Add(jogador);
-    //}
-    //public void ObterJogadores()
-    //{
-    //    foreach(var jogador in Jogadores)
-    //    {
-    //        Console.WriteLine($"Nome: {jogador.Nome}, Idade: {jogador.Idade}, Posicao: {jogador.Posicao}");
-    //    }
-    //}
-    public void RegistarResultado(int marcados, int sofridos)
+/*    public void AdicionarMembro(jogador membro)
     {
-        this.Marcados += marcados;
-        this.Sofridos += sofridos;
-        if(marcados > sofridos)
+        jogadores.Add(membro);
+    }*/
+    public void RegistarResultados(int marcados, int sofridos)
+    {
+        marcados+=marcados;
+        sofridos-=sofridos;
+        if (marcados > sofridos)
         {
-            this.Pontos += 3;
-        }
-        else if(marcados == sofridos)
+            pontos+=3;
+        }else if(marcados == sofridos)
         {
-           this.Pontos += 1;
+            pontos+=1;
         }
+        else
+        {
+            pontos+=0;
+        }
+
     }
-    
 }
