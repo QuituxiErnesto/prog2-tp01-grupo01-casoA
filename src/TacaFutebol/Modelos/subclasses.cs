@@ -12,6 +12,7 @@ public class Jogador : Pessoa
         this.camisola = camisola;
         this.posicao = posicao;
     }
+   
     public int Camisola
     {
         get
