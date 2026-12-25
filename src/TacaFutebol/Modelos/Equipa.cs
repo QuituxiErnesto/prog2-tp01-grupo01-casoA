@@ -21,6 +21,7 @@ public class Equipa
         }else
         {
             jogadores.Add(jogador);
+            Console.WriteLine($" Adicionado");
         }
     }
     public void RegistarResultados(int marcados, int sofridos)
@@ -38,6 +39,13 @@ public class Equipa
         {
             pontos+=0;
         }
-
     }
+        public void MostarEquipa()
+    {
+        foreach(var jogador in jogadores)
+        {
+            Console.WriteLine(jogador);
+        }
+    }
+
 }
