@@ -1,3 +1,5 @@
+var e1=new Equipa("Barca",4,2,1);
+e1.AdicionarMembro("Jose");
 
 
 public class Equipa
@@ -14,9 +16,15 @@ public class Equipa
         this.marcados=marcados;
         this.sofridos=sofridos;
     }
-    public void AdicionarMembro(Jogador membro)
+    public void AdicionarMembro(Jogador jogador)
     {
-        jogadores.Add(membro);
+        if (jogadores.Contains(jogador))
+        {
+            throw new CompeticaoException("Este jogador ja existe!");
+        }else
+        {
+            jogadores.Add(jogador.ToString());
+        }
     }
     public void RegistarResultados(int marcados, int sofridos)
     {
