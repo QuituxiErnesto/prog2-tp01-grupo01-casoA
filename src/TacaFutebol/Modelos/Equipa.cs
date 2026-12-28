@@ -17,13 +17,13 @@ public class Equipa
     {
         if(jogadores.Count >= 10)
         {
-           throw new CompeticaoException("Maximo de \"10\" Membros!");
+           throw new EquipaCompletaException("Maximo de \"10\" Membros!");
         }
         else
         {
             if (jogadores.Any(j=> j.Camisola==jogador.Camisola))
             {
-                throw new CompeticaoException("Este jogador ja existe!");
+                throw new JogadorDuplicadoException("Este jogador ja existe!");
             }
             else
             {
