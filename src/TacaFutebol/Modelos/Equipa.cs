@@ -15,19 +15,26 @@ public class Equipa
     }
     public void AdicionarMembro(Jogador jogador)
     {
-        if (jogadores.Contains(jogador))
+        if(jogadores.Count >= 10)
         {
-            throw new CompeticaoException("Este jogador ja existe!");
-        }else
+           throw new CompeticaoException("Maximo de \"10\" Membros!");
+        }
+        else
         {
-            jogadores.Add(jogador);
-            Console.WriteLine($" Adicionado");
+             if (jogadores.Contains(jogador))
+            {
+                throw new CompeticaoException("Este jogador ja existe!");
+            }else
+            {
+                jogadores.Add(jogador);
+                Console.WriteLine("Jogador adicionado");
+            }
         }
     }
     public void RegistarResultados(int marcados, int sofridos)
     {
         marcados+=marcados;
-        sofridos-=sofridos;
+        sofridos+=sofridos;
         if (marcados > sofridos)
         {
             pontos+=3;
