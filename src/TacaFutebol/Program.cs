@@ -16,5 +16,5 @@ e2.AdicionarMembro(j6);
 
 e1.MostarEquipa();
 e2.MostarEquipa();
-var a1 = new Arbitro("Jose", 25,"regional");
+var a1 = new Arbitro("Jose", 25,"Regional");
 var jg1 = new Jogo(e1,e2,a1,3,2);

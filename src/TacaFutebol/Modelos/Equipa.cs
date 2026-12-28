@@ -28,7 +28,7 @@ public class Equipa
             else
             {
                 jogadores.Add(jogador);
-                Console.WriteLine("Jogador adicionado");
+                Console.WriteLine($"{jogador} adicionado a equipa: {this.nome}");
             }
         }
     }
@@ -51,6 +51,7 @@ public class Equipa
     }
         public void MostarEquipa()
     {
+        Console.WriteLine($"======LISTA DE EQUIPA: {this.nome}.======");
         foreach(var jogador in jogadores)
         {
             Console.WriteLine(jogador);
