@@ -21,10 +21,11 @@ public class Equipa
         }
         else
         {
-             if (jogadores.Contains(jogador))
+            if (jogadores.Any(j=> j.Camisola==jogador.Camisola))
             {
                 throw new CompeticaoException("Este jogador ja existe!");
-            }else
+            }
+            else
             {
                 jogadores.Add(jogador);
                 Console.WriteLine("Jogador adicionado");
@@ -38,7 +39,8 @@ public class Equipa
         if (marcados > sofridos)
         {
             pontos+=3;
-        }else if(marcados == sofridos)
+        }
+        else if(marcados == sofridos)
         {
             pontos+=1;
         }
