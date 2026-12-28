@@ -11,3 +11,7 @@ public class JogadorDuplicadoException : CompeticaoException
 {
     public JogadorDuplicadoException(string mensagem) : base(mensagem) { }
 }
+public class ResultadoInvalidoException : CompeticaoException
+{
+    public ResultadoInvalidoException(string mensagem) : base(mensagem) { }
+}
