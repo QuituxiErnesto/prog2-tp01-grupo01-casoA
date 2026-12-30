@@ -2,6 +2,10 @@
 public class Pessoa
 {
     private string nome;
+    public string Nome
+    {
+        get{return Nome;}
+    }
     private int idade;
 
         public Pessoa(string nome, int idade)

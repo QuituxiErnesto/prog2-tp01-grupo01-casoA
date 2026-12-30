@@ -8,6 +8,10 @@ public class Equipa
     private List<Jogador> jogadores=new List<Jogador>();
     public Equipa(string nome,int pontos,int marcados, int sofridos)
     {
+        if (string.IsNullOrWhiteSpace(nome))
+        {
+            throw new NomeInvalido("Campo Obrigatorio");
+        }
         this.nome=nome;
         this.pontos=pontos;
         this.marcados=marcados;
