@@ -29,7 +29,7 @@ public class Torneio
                 return equipa;
             }
         }
-        return null;
+        throw new EquipaInvalidaException($"Equipa {nome} nao encontrada");
     }
     public Arbitro ProcurarArbitro(string nome)
     {
@@ -40,7 +40,7 @@ public class Torneio
                 return arbitro;
             }
         }
-        return null;
+        throw new ArbitroInvalidoException($"Equipa {nome} nao encontrada");;
     }
     public void RegistarJogo(Jogo jogo)
     {
