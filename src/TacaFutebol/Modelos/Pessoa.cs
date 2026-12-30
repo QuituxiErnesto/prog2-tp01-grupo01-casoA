@@ -4,7 +4,7 @@ public class Pessoa
     private string nome;
     public string Nome
     {
-        get{return Nome;}
+        get{return nome;}
     }
     private int idade;
 

@@ -40,7 +40,7 @@ public class Torneio
                 return arbitro;
             }
         }
-        throw new ArbitroInvalidoException($"Equipa {nome} nao encontrada");;
+        throw new ArbitroInvalidoException($"Arbitro {nome} nao encontrada");;
     }
     public void RegistarJogo(Jogo jogo)
     {
