@@ -36,13 +36,15 @@ while (true)
         string nomeJogador = Console.ReadLine();
         Console.Write("Idade: ");
         int idade = Int32.Parse(Console.ReadLine());
-       Console.Write("Numero da Camisola: ");
+        Console.Write("Numero da Camisola: ");
         int camisola = Int32.Parse(Console.ReadLine());
         Console.Write("Posicao: ");
         string posicao = Console.ReadLine();
-
-        torneio.InscreverJogador(new Jogador(nomeJogador,idade,camisola,posicao));
-        Console.WriteLine($"Jogador ({nomeJogador}) Inscrito");
+        Console.Write("Nome da Equipa: ");
+        string nomeEquipaJogador = Console.ReadLine();
+        Equipa equipaJogador = torneio.ProcurarEquipa(nomeEquipaJogador);
+        torneio.InscreverJogador(new Jogador(nomeJogador,idade,camisola,posicao), equipaJogador);
+        Console.WriteLine($"Jogador {nomeJogador} Inscrito");
         break;
 
         case 3:

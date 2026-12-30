@@ -10,8 +10,9 @@ public class Torneio
     {
         equipas.Add(equipa);
     }
-        public void InscreverJogador(Jogador jogador)
+        public void InscreverJogador(Jogador jogador, Equipa equipa)
     {
+        equipa.AdicionarMembro(jogador);
         pessoas.Add(jogador);
     }
     public void RegistarArbitro(Arbitro arbitro)
