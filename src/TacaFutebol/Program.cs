@@ -13,7 +13,9 @@ while (true)
     Console.WriteLine("0 - Sair");
     Console.Write("Escolhe uma opção(1/6): ");
 
-    escolha = Int32.Parse(Console.ReadLine());
+    try
+    {
+        escolha = Int32.Parse(Console.ReadLine());
 
     switch (escolha)
     {
@@ -81,7 +83,16 @@ while (true)
         Console.WriteLine($"Jogo ({nomeCasa} x {nomeVisitante}) Registado");
         break;
 
+        default:
+        Console.WriteLine("Escolha Invalida");
+        break;
+
         
+    }
+    }
+    catch(CompeticaoException e)
+    {
+        System.Console.WriteLine($"Erro: {e}");
     }
 }
 
