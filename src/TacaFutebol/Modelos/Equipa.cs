@@ -6,6 +6,18 @@ public class Equipa
     {
         get { return nome; }
     }
+    public int Pontos
+    {
+        get { return pontos; }
+    }
+    public int Marcados
+    {
+        get { return marcados; }
+    }
+    public int Sofridos
+    {
+        get { return sofridos; }
+    }
     private int pontos;
     private int marcados;
     private int sofridos;
@@ -43,8 +55,8 @@ public class Equipa
     }
     public void RegistarResultados(int marcados, int sofridos)
     {
-        marcados+=marcados;
-        sofridos+=sofridos;
+        this.marcados+=marcados;
+        this.sofridos+=sofridos;
         if (marcados > sofridos)
         {
             pontos+=3;
@@ -56,7 +68,7 @@ public class Equipa
         else
         {
             pontos+=0;
-        }
+        }        
     }
         public void MostarEquipa()
     {

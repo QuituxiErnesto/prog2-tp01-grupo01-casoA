@@ -45,4 +45,11 @@ public class Torneio
     {
         jogos.Add(jogo);
     }
+    public void MostrarTabela()
+    {
+        foreach (Equipa equipa in equipas)
+        {
+            Console.WriteLine($"{equipa.Nome} - Pontos: {equipa.Pontos} Marcados: {equipa.Marcados} Sofridos: {equipa.Sofridos}");
+        }
+    }
 }

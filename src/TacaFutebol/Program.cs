@@ -17,7 +17,7 @@ while (true)
 
     switch (escolha)
     {
-        case 1:
+        case 1: //Registar equipa
         Console.Write("Nome da Equipa: ");
         string nomeEquipa = Console.ReadLine();
         Console.Write("Pontos: ");
@@ -68,12 +68,14 @@ while (true)
         int golosCasa = Int32.Parse(Console.ReadLine());
         Console.Write("Golos Visitante: ");
         int golosVisitante = Int32.Parse(Console.ReadLine());
-        Equipa equipaCasa = torneio.ProcurarEquipa(nomeCasa);
 
+        Equipa equipaCasa = torneio.ProcurarEquipa(nomeCasa);
         Equipa equipaVisitante = torneio.ProcurarEquipa(nomeVisitante);
         Arbitro arbitroJogo = torneio.ProcurarArbitro(nomeArbitroJogo);
 
         torneio.RegistarJogo(new Jogo(equipaCasa, equipaVisitante, arbitroJogo, golosCasa, golosVisitante));
+        equipaCasa.RegistarResultados(golosCasa, golosVisitante); // <-- NOVA
+        equipaVisitante.RegistarResultados(golosVisitante, golosCasa); // <-- NOVA
         Console.WriteLine($"Jogo ({nomeCasa} x {nomeVisitante}) Registado");
         break;
 
