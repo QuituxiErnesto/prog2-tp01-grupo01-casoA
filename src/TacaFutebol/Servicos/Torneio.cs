@@ -2,11 +2,47 @@ public class Torneio
 {
     List<Equipa> equipas = new List<Equipa>();
     List<Equipa> equipasClassificacao = new List<Equipa>();
+    List<Arbitro> arbitros = new List<Arbitro>();
     List<Pessoa> pessoas = new List<Pessoa>();
     List<Jogo> jogos = new List<Jogo>();
 
     public void AdicionarEquipa(Equipa equipa)
     {
         equipas.Add(equipa);
+    }
+        public void InscreverJogador(Jogador jogador)
+    {
+        pessoas.Add(jogador);
+    }
+    public void RegistarArbitro(Arbitro arbitro)
+    {
+        arbitros.Add(arbitro);
+        pessoas.Add(arbitro);
+    }
+    public Equipa ProcurarEquipa(string nome)
+    {
+        foreach (Equipa equipa in equipas)
+        {
+            if (equipa.Nome == nome)
+            {
+                return equipa;
+            }
+        }
+        return null;
+    }
+    public Arbitro ProcurarArbitro(string nome)
+    {
+        foreach (Arbitro arbitro in arbitros)
+        {
+            if (arbitro.Nome == nome)
+            {
+                return arbitro;
+            }
+        }
+        return null;
+    }
+    public void RegistarJogo(Jogo jogo)
+    {
+        jogos.Add(jogo);
     }
 }

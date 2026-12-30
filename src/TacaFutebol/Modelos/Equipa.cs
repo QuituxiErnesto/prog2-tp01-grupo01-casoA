@@ -2,6 +2,10 @@
 public class Equipa
 {
     private string nome;
+    public string Nome
+    {
+        get { return nome; }
+    }
     private int pontos;
     private int marcados;
     private int sofridos;
@@ -10,12 +14,13 @@ public class Equipa
     {
         if (string.IsNullOrWhiteSpace(nome))
         {
-            throw new NomeInvalido("Campo Obrigatorio");
+            throw new NomeInvalidoException("Campo Obrigatorio");
         }
         this.nome=nome;
         this.pontos=pontos;
         this.marcados=marcados;
         this.sofridos=sofridos;
+        
     }
     public void AdicionarMembro(Jogador jogador)
     {

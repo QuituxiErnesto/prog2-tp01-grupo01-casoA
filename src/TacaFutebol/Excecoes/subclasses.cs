@@ -10,7 +10,7 @@ public class ResultadoInvalidoException : CompeticaoException
 {
     public ResultadoInvalidoException(string mensagem) : base(mensagem) { }
 }
-public class NomeInvalido : CompeticaoException
+public class NomeInvalidoException : CompeticaoException
 {
-    public NomeInvalido(string mensagem) : base(mensagem) { }
+    public NomeInvalidoException(string mensagem) : base(mensagem) { }
 }

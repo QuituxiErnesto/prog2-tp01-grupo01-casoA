@@ -28,6 +28,7 @@ public class Jogador : Pessoa
 public class Arbitro : Pessoa
 {
     private string categoria;
+    
 
     public Arbitro(string nome, int idade, string categoria) : base(nome, idade)
     {
