@@ -14,7 +14,11 @@ public class NomeInvalidoException : CompeticaoException
 {
     public NomeInvalidoException(string mensagem) : base(mensagem) { }
 }
-public class EquipaInvalida : CompeticaoException
+public class EquipaInvalidaException : CompeticaoException
 {
-    public EquipaInvalida(string mensagem) : base(mensagem) { }
+    public EquipaInvalidaException(string mensagem) : base(mensagem) { }
+}
+public class ArbitroInvalidoException : CompeticaoException
+{
+    public ArbitroInvalidoException(string mensagem) : base(mensagem) { }
 }
