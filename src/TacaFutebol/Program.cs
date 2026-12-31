@@ -83,6 +83,26 @@ while (true)
         Console.WriteLine($"Jogo ({nomeCasa} x {nomeVisitante}) Registado");
         break;
 
+        case 5:
+        Console.WriteLine("=== Tabela de Classificacao ===");
+        foreach (Equipa equipa in torneio.OrdemClassificacao())
+        {
+            Console.WriteLine($"{equipa.Nome} - Pontos: {equipa.Pontos}, Marcados: {equipa.Marcados}, Sofridos: {equipa.Sofridos}");
+        }
+        break;
+        
+        case 6:
+        Console.WriteLine("=== Lista de Pessoas ===");
+        foreach (Pessoa pessoa in torneio.ListaDePessoa())
+        {
+            Console.WriteLine(pessoa.Nome);
+        }
+        break;
+
+        case 0:
+        Console.WriteLine("A sair...");
+        return;
+        
         default:
         Console.WriteLine("Escolha Invalida");
         break;

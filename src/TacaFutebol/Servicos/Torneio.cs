@@ -5,6 +5,17 @@ public class Torneio
     List<Arbitro> arbitros = new List<Arbitro>();
     List<Pessoa> pessoas = new List<Pessoa>();
     List<Jogo> jogos = new List<Jogo>();
+    public List<Equipa> OrdemClassificacao()
+    {
+        equipasClassificacao= equipas.OrderByDescending(e => e.Pontos)
+        .ThenByDescending(e => e.Marcados)
+        .ToList();
+        return equipasClassificacao;
+    }
+    public List<Pessoa> ListaDePessoa()
+    {
+        return pessoas;
+    }
 
     public void AdicionarEquipa(Equipa equipa)
     {
