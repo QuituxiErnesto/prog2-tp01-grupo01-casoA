@@ -10,7 +10,7 @@ Cada turma poderá inscrever uma equipa e indicar os jogadores que fazem parte d
 
 ## Como vamos organizar o código
 
-Vamos usar Programação Orientada a Objectos (POO). Para isso, pensamos criar as classes `Turma`, `Equipa`, `Jogador`, `Arbitro` e `Jogo`.
+Vamos usar Programação Orientada a Objectos (POO). Para isso, pensamos criar as classes `Equipa`, `Jogador`, `Arbitro` e `Jogo`.
 
 Por exemplo, a classe `Equipa` vai guardar os jogadores inscritos. Já a classe `Jogo` vai ligar as duas equipas ao árbitro que vai dirigir a partida.
 
