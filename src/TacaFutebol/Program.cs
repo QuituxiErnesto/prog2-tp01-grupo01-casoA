@@ -15,8 +15,8 @@ while (true)
 
     try
     {
-        Console.WriteLine();//linha vazia apenas
         escolha = Int32.Parse(Console.ReadLine());
+        Console.WriteLine();//Proposital
 
         switch (escolha)
         {
@@ -100,7 +100,7 @@ while (true)
             int numero = 1;
             foreach (Pessoa pessoa in torneio.ListaDePessoa())
             {
-                Console.WriteLine(pessoa.Nome);
+                Console.WriteLine($"{numero} {pessoa.Nome}");
                 numero++;
             }
             break;
@@ -115,6 +115,7 @@ while (true)
 
         
         }
+        Console.WriteLine();//Proposital
     }
     catch(CompeticaoException e)
     {
